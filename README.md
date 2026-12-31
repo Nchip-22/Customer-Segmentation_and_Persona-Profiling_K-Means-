@@ -26,7 +26,7 @@ Use customer data from `online_retail.csv` (1,000 rows) to group customers based
 
 ## Tools & Libraries
 - Python
-- Google Colab / Jupyter Notebook
+- Jupyter Notebook
 - Pandas, NumPy
 - Matplotlib, Seaborn
 - Scikit-learn (StandardScaler, KMeans, Silhouette Score)
